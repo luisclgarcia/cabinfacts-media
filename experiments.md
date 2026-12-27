@@ -9,3 +9,4 @@ Videos 15, 16, 17 go out on separate days (Sun, Wed, Fri) instead of 7 at once. 
 
 - 27 Dec 2026 run: no result yet. Video 15 went out the same day and 16, 17 are still scheduled, so nothing is 5 days old. Test 1 continues; it was not swapped for a new one.
 - Video 18 (Mon 28 Dec) joins the test: same format, one video per slot. Judge 15 to 18 once each is 5 days old.
+- 27 Dec 2026: the owner moved posting to one video a day at 18:00, starting Tue 29 Dec. Test 1 now asks whether one video a day beats the old bursts of 7. Compare views per video and total weekly views and follows. If views per video fall clearly for two weeks, recommend a slower pace in the report; the owner decides.
