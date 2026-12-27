@@ -31,7 +31,8 @@ First list Buffer posts with status `scheduled`. Fill only empty daily slots, or
 - `python3 engine/make.py NN NN NN --preview`, then LOOK at each out/NN-name.png. Fix anything unclear, clipped, overlapping or ugly and preview again.
 - `python3 engine/make.py NN NN NN` renders out/cabinfacts-NN-name.mp4 and the thumbnail out/cover-NN-name.png. Look at each cover: title and drawing must be readable and inside the centre square.
 
-## 5. Post
+## 5. Preview, then post
+- Before scheduling anything in Buffer, send the owner every new finished mp4 with SendUserFile (status proactive, display render, posting order, one call), with a caption listing each title and its posting day. This is for information only: never wait for a reply or approval, carry on straight away. If sending fails, retry once, then carry on and say so in the report.
 - `bash engine/publish_media.sh NN NN NN` prints public links. Give each mp4 link to Buffer `upload_asset` (url, name) and wait for status ready.
 - `create_post` once per channel, schedulingType automatic, mode customScheduled, dueAt with the right Lisbon offset (+00:00 winter, +01:00 summer).
   - Caption: `Title sentence. Short hook sentence. Follow for more cabin facts. #aviation #cabincrew #flying #travel #cabinfacts`
