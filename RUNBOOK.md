@@ -49,7 +49,7 @@ a channel is disconnected, a render or upload fails twice, or a fact can't be ve
 
 ## Growth and feedback
 - Goal: reach first, then revenue. Judge each test on views, average watch time, shares and follows per view, and keep what wins.
-- The owner has approved improving the profile pages (YouTube, TikTok, Instagram) and following similar aviation accounts, a few at a time. That needs a signed-in browser, so weekly cloud runs skip it and put suggestions in the report instead.
+- The owner has approved improving the profile pages (YouTube, TikTok, Instagram) and following similar aviation accounts, a few at a time. He does this himself on his phone from a separate Saturday list (see suggested-follows.md), so the weekly video run skips it.
 - Keep the "fact-checked by real crew" line in every bio: the owner reviews the videos and sends feedback. Add his feedback to this runbook as a rule.
 - Pin a video only once it clearly beats the rest (several times the channel's usual views).
 - Say so in the report when a revenue threshold is close. Look up the platform's current rules first.
