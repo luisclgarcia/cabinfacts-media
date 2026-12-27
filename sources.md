@@ -11,3 +11,6 @@
 - 15 Round windows: Comet squarer windows, corner stress concentration, two aircraft lost in 1954: FAA material via https://www.businesstoday.in/latest/trends/photo/why-are-airplane-windows-round-the-deadly-lesson-behind-their-shape-542288-2026-07-10 ; https://www.afar.com/magazine/the-real-reason-airplanes-have-rounded-windows ; https://mentalfloss.com/article/84603/why-are-airplane-windows-round
 - 16 White trails: https://www.faa.gov/contrails ; https://www.faa.gov/contrails/fact-sheet ; https://www.epa.gov/contrails (cold-breath comparison, minutes in dry air, hours in humid air)
 - 17 No row 13: Lufthansa skips 13 and 17, 17 unlucky in Italy and Brazil: https://www.slashgear.com/1937116/why-airlines-skip-row-13-explained-lufthansa-confirms ; https://thepointsguy.com/news/why-airplanes-dont-have-a-13th-row ; https://www.euronews.com/travel/2023/03/21/which-airlines-skip-row-13-and-where-does-the-superstition-come-from
+
+# Week 4 sources
+- 18 Barking plane (A320 family power transfer unit cycling on and off, mostly while taxiing on one engine; it transfers pressure, not fluid): https://thepointsguy.com/news/why-airbus-planes-sometimes-bark ; https://askthepilot.com/?p=3047 ; https://aerospaceglobalnews.com/news/airbus-ptu-barking-dog-noise/

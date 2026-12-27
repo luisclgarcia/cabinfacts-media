@@ -425,6 +425,42 @@ def clover(p,t,s):
         p.poly([(500,350),(500+150*c+100*nx,350+150*sn+100*ny),(500+190*c,350+190*sn),(500+150*c-100*nx,350+150*sn-100*ny)],GREEN,0)
         p.line([(500,350),(500+150*c,350+150*sn)],6,(30,84,62))
 ILL.update({"sqwin":sqwin,"roundwin":roundwin,"contrail":contrail,"jet":jet,"flake":flake,"breath":breath,"rows":rows,"clover":clover})
+def dog(p,t,s,ox=0,oy=0,z=1.0):
+    o=ease(max(0,math.sin(t*9))); q=lambda pts:[(ox+x*z,oy+y*z) for x,y in pts]; e=lambda x,y,a,b,*k:p.ell(ox+x*z,oy+y*z,a*z,b*z,*k)
+    p.poly(q([(330,470),(560,440),(610,700),(270,700)]),PEACH)
+    p.poly(q([(560,410),(745,425),(735,455+45*o),(570,470+25*o)]),RED,5)
+    e(450,330,165,155,PEACH); p.poly(q([(545,265),(720,300),(775,345),(765,400),(560,425)]),PEACH); e(760,330,32,26,INK,0)
+    p.poly(q([(330,215),(395,200),(405,330),(365,450),(300,440),(280,330)]),(150,104,76)); e(500,275,17,21,INK,0)
+    p.poly(q([(330,455),(560,440),(566,480),(334,497)]),RED,5)
+    if s.get("v")==1: cross(p,800,480,930,610,ease((t-0.4)/0.5))
+def barkplane(p,t,s):
+    ground(p,t,s); p.text((560,150),"WOOF!",int(120*(0.94+0.06*math.sin(t*9))),RED)
+    for k in range(3):
+        a=34+34*k+6*math.sin(t*9); p.line([(530+a*1.5*math.cos(x),325-a*0.85*math.sin(x)) for x in np.linspace(0.6,2.54,10)],7,YEL)
+def hydro(p,t,s):
+    v=s.get("v",0); low=0.62*ease((t-0.3)/0.7) if v==1 else (0.62-0.5*(0.5-0.5*math.cos(t*5)) if v==2 else 0)
+    p.line([(300,600),(300,690),(700,690),(700,600)],16,DK)
+    for x,f,c in ((180,0.0,GREEN),(580,low,YEL)):
+        p.poly(rr(x,170,x+240,610,40),WHT); y=230+350*f; p.poly(rr(x+16,y,x+224,594,24),c,0); p.poly(rr(x,170,x+240,610,40),None,7)
+    for x in (300,700): p.text((x,570),"PRESSURE",34)
+    p.text((300,115),"1",80); p.text((700,115),"2",80)
+    if v==1: arrow(p,875,260,875,480,RED,12)
+    if v==2:
+        o=12*math.sin(t*9); p.ell(500,690,62,62,RED)
+        for k in range(3):
+            a=t*8+k*2.094; p.line([(500,690),(500+42*math.cos(a),690+42*math.sin(a))],9,WHT)
+        arrow(p,445+o,520,545+o,520,RED,12)
+def oneeng(p,t,s):
+    p.line([(40,660),(960,660)],6)
+    p.poly([(400,395),(400,425),(70,375),(70,360)],LT); p.poly([(600,395),(600,425),(930,375),(930,360)],LT); p.poly([(478,240),(522,240),(512,80),(488,80)],RED)
+    for x in (500,): p.line([(x,520),(x,620)],10,DK); p.ell(x,630,18,28,INK,0)
+    p.ell(500,380,145,150,WHT); p.poly([(415,335),(585,335),(565,290),(435,290)],DK)
+    for x,on in ((255,1),(745,0)):
+        p.line([(x,405),(x,425)],12); p.ell(x,485,75,75,LT); p.ell(x,485,54,54,DK,4)
+        for k in range(4):
+            a=(t*9 if on else 0.4)+k*math.pi/2; p.line([(x,485),(x+44*math.cos(a),485+44*math.sin(a))],7,WHT if on else GREY)
+    p.text((255,615),"ON",56,GREEN); p.text((745,615),"OFF",56,RED)
+ILL.update({"dog":dog,"barkplane":barkplane,"hydro":hydro,"oneeng":oneeng})
 def layout(words,size):
     f=ImageFont.truetype(FB,size); sp=f.getlength(" "); lines=[[]]; w=0
     for i,(t,h) in enumerate(words):
