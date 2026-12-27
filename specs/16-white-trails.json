@@ -1,0 +1,45 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "contrail",
+   "text": "What are those *white lines* behind planes?"
+  },
+  {
+   "art": "flake",
+   "text": "Not smoke. They're mostly *ice.*",
+   "size": 100
+  },
+  {
+   "art": "jet",
+   "text": "Jet engines release hot, *humid* air.",
+   "size": 100
+  },
+  {
+   "art": "flake",
+   "text": "In freezing air, that turns into *ice crystals.*"
+  },
+  {
+   "art": "breath",
+   "text": "A bit like your *breath* on a cold day.",
+   "size": 100
+  },
+  {
+   "art": "contrail",
+   "v": 1,
+   "text": "In dry air, the trail *vanishes fast.*",
+   "size": 100
+  },
+  {
+   "art": "contrail",
+   "v": 2,
+   "text": "In humid air, it can last for *hours.*",
+   "size": 100
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100
+  }
+ ]
+}

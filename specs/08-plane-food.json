@@ -1,0 +1,37 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "food",
+   "text": "Plane food isn't always the *chef's fault.*"
+  },
+  {
+   "art": "food",
+   "text": "Up there, your *taste buds* get weaker.",
+   "v": 1,
+   "size": 100
+  },
+  {
+   "art": "salt",
+   "text": "Salt can taste up to *30% weaker.*",
+   "label": "-30%",
+   "size": 100,
+   "say": "Salt can taste up to thirty percent weaker."
+  },
+  {
+   "art": "drop",
+   "text": "And the *dry cabin air* dulls your sense of smell.",
+   "v": 1
+  },
+  {
+   "art": "salt",
+   "text": "So airline chefs add *extra seasoning.*",
+   "v": 1,
+   "size": 100
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts."
+  }
+ ]
+}

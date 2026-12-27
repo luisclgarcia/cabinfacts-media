@@ -1,0 +1,45 @@
+{
+ "brand": "CABIN FACTS",
+ "key": 2,
+ "bpm": 102,
+ "scenes": [
+  {
+   "art": "bubble",
+   "text": "*Cabin crew, arm doors and cross-check.*",
+   "hold": 1.2
+  },
+  {
+   "art": "door",
+   "text": "Here's what it *means.*",
+   "size": 104,
+   "hold": 0.8
+  },
+  {
+   "art": "door",
+   "text": "Arming connects the *escape slide* to the door.",
+   "v": 3,
+   "hold": 1.1
+  },
+  {
+   "art": "slide",
+   "text": "Open it now, and the slide *inflates in seconds.*",
+   "hold": 1.2
+  },
+  {
+   "art": "clipboard",
+   "text": "Cross-check means a colleague *confirms* it's done.",
+   "hold": 1.1
+  },
+  {
+   "art": "ground",
+   "text": "After landing, we *disarm* before anyone opens a door.",
+   "hold": 1.2
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100,
+   "hold": 1.3
+  }
+ ]
+}

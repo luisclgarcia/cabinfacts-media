@@ -1,0 +1,49 @@
+{
+ "brand": "CABIN FACTS",
+ "key": 3,
+ "bpm": 104,
+ "scenes": [
+  {
+   "art": "mask",
+   "text": "*Put your own mask on first.*",
+   "size": 104,
+   "hold": 1.1
+  },
+  {
+   "art": "mask",
+   "text": "It's *not* selfish.",
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "watch",
+   "text": "At cruising altitude, you have *under a minute* of clear thinking without oxygen.",
+   "label": "< 60 sec",
+   "size": 84,
+   "hold": 1.2
+  },
+  {
+   "art": "watchfast",
+   "text": "After that, you *can't help* anyone.",
+   "label": "< 60 sec",
+   "size": 100
+  },
+  {
+   "art": "mask",
+   "text": "The masks give about *12–15 minutes* of oxygen.",
+   "hold": 1.1,
+   "say": "The masks give about 12 to 15 minutes of oxygen."
+  },
+  {
+   "art": "descent",
+   "text": "That's all the pilots need to *descend* to breathable air.",
+   "hold": 1.2
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100,
+   "hold": 1.3
+  }
+ ]
+}

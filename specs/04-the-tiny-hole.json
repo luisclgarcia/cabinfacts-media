@@ -1,0 +1,47 @@
+{
+ "brand": "CABIN FACTS",
+ "key": 5,
+ "bpm": 100,
+ "scenes": [
+  {
+   "art": "holewin",
+   "text": "There's a *tiny hole* in your window.",
+   "size": 100
+  },
+  {
+   "art": "holewin",
+   "text": "It's *supposed* to be there.",
+   "v": 1,
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "panes",
+   "text": "The window has *three panes.*",
+   "size": 104
+  },
+  {
+   "art": "panes",
+   "text": "The hole *balances the pressure* between them.",
+   "v": 1,
+   "hold": 1.1
+  },
+  {
+   "art": "panes",
+   "text": "So the *outer pane* takes the load.",
+   "v": 2,
+   "size": 100
+  },
+  {
+   "art": "holewin",
+   "text": "It also stops the window *fogging up.*",
+   "size": 100
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100,
+   "hold": 1.3
+  }
+ ]
+}

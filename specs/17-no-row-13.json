@@ -1,0 +1,48 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "rows",
+   "text": "Ever noticed there's *no row 13?*",
+   "size": 100
+  },
+  {
+   "art": "rows",
+   "v": 1,
+   "text": "Some airlines jump from *12 to 14.*",
+   "size": 100
+  },
+  {
+   "art": "clover",
+   "text": "The reason? Pure *superstition.*",
+   "size": 100
+  },
+  {
+   "art": "rows",
+   "v": 1,
+   "nums": [
+    "16",
+    "18",
+    "17"
+   ],
+   "text": "Lufthansa skips *row 17* too.",
+   "size": 100
+  },
+  {
+   "art": "bigtext",
+   "label": "17",
+   "text": "In Italy and Brazil, *17* is the unlucky one."
+  },
+  {
+   "art": "rows",
+   "v": 1,
+   "text": "Sitting in row 14? *Count again.*",
+   "size": 100
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100
+  }
+ ]
+}

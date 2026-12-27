@@ -1,0 +1,48 @@
+{
+ "brand": "CABIN FACTS",
+ "key": -4,
+ "bpm": 98,
+ "scenes": [
+  {
+   "art": "nosmoke",
+   "text": "Smoking has been *banned* for decades.",
+   "size": 100
+  },
+  {
+   "art": "ashtray",
+   "text": "So why does the toilet still have an *ashtray?*",
+   "hold": 1.1
+  },
+  {
+   "art": "clipboard",
+   "text": "Because it's *required* by regulation.",
+   "size": 100,
+   "hold": 1.1
+  },
+  {
+   "art": "ashtray",
+   "text": "If someone breaks the rule, they need a *safe place* to put it out.",
+   "v": 1,
+   "size": 86,
+   "hold": 1.2
+  },
+  {
+   "art": "bin",
+   "text": "*Not* the paper bin.",
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "ground",
+   "text": "A plane can be *grounded* if it's missing.",
+   "size": 100,
+   "hold": 1.1
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100,
+   "hold": 1.3
+  }
+ ]
+}

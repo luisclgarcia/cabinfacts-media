@@ -1,0 +1,48 @@
+{
+ "brand": "CABIN FACTS",
+ "key": -1,
+ "bpm": 100,
+ "scenes": [
+  {
+   "art": "seat",
+   "text": "Why must your seat be *upright* for landing?",
+   "hold": 1.1
+  },
+  {
+   "art": "sleeper",
+   "text": "It's *not* about comfort.",
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "seat",
+   "text": "A reclined seat *blocks* the row behind you.",
+   "v": 1,
+   "hold": 1.2
+  },
+  {
+   "art": "watchfast",
+   "text": "In an evacuation, *every second* counts.",
+   "size": 100
+  },
+  {
+   "art": "seat",
+   "text": "Same for the *tray table.*",
+   "v": 2,
+   "size": 104,
+   "hold": 1.1
+  },
+  {
+   "art": "seat",
+   "text": "And upright is the *safest position* to brace from.",
+   "v": 3,
+   "hold": 1.2
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100,
+   "hold": 1.3
+  }
+ ]
+}

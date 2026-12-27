@@ -1,0 +1,13 @@
+# Week 2 sources
+- 08 Plane food: Fraunhofer IBP (salt 20–30% less intense, sugar 15–20%) https://www.ibp.fraunhofer.de/en/press-media/research-in-focus/a-feast-for-research.html ; Lufthansa study coverage (Gulf News, Chowhound)
+- 09 Ears pop: 14 CFR 25.841 cabin altitude max 8,000 ft https://www.law.cornell.edu/cfr/text/14/25.841
+- 10 Dry air: cabin RH averages 10–20%, outside air very dry, 20–30 air changes/h https://pmc.ncbi.nlm.nih.gov/articles/PMC7126907
+- 11 Triangle: Lufthansa Technik via Pulse/Bild (slats/flaps view); Reader's Digest (de-icing check)
+- 12 Toilet: HowStuffWorks (vacuum flush); KLM blog (about 1 cup of water); IOL (tank emptied by trucks after landing)
+- 13 Left side: Afar (port side, ship tradition); View from the Wing (servicing on right, captain in left seat)
+- 14 Wings: Boeing 787 ultimate-load test, 150% load, ~7.6 m upward flex, passed https://boeing.mediaroom.com/2010-04-07-Boeing-Confirms-Success-on-787-Wing-Fuselage-Ultimate-Load-Test
+
+# Week 3 sources
+- 15 Round windows: Comet squarer windows, corner stress concentration, two aircraft lost in 1954: FAA material via https://www.businesstoday.in/latest/trends/photo/why-are-airplane-windows-round-the-deadly-lesson-behind-their-shape-542288-2026-07-10 ; https://www.afar.com/magazine/the-real-reason-airplanes-have-rounded-windows ; https://mentalfloss.com/article/84603/why-are-airplane-windows-round
+- 16 White trails: https://www.faa.gov/contrails ; https://www.faa.gov/contrails/fact-sheet ; https://www.epa.gov/contrails (cold-breath comparison, minutes in dry air, hours in humid air)
+- 17 No row 13: Lufthansa skips 13 and 17, 17 unlucky in Italy and Brazil: https://www.slashgear.com/1937116/why-airlines-skip-row-13-explained-lufthansa-confirms ; https://thepointsguy.com/news/why-airplanes-dont-have-a-13th-row ; https://www.euronews.com/travel/2023/03/21/which-airlines-skip-row-13-and-where-does-the-superstition-come-from

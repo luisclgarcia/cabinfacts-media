@@ -1,0 +1,55 @@
+{
+ "brand": "CABIN FACTS",
+ "key": -2,
+ "bpm": 96,
+ "scenes": [
+  {
+   "art": "door",
+   "text": "You *can't* open a plane door mid-flight.",
+   "v": 1,
+   "size": 100,
+   "say": "You can't open a plane door mid flight."
+  },
+  {
+   "art": "door",
+   "text": "Not even if you *tried.*",
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "door",
+   "text": "The cabin is *pressurised.*",
+   "v": 2,
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "door",
+   "text": "That pressure *pushes* the door into its frame.",
+   "v": 2
+  },
+  {
+   "art": "weight",
+   "text": "With *several tonnes* of force.",
+   "size": 104
+  },
+  {
+   "art": "door",
+   "text": "*No human* is that strong.",
+   "v": 1,
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "ground",
+   "text": "It only opens once we're *on the ground.*",
+   "hold": 1.1
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100,
+   "hold": 1.3
+  }
+ ]
+}

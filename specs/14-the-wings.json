@@ -1,0 +1,36 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "wing",
+   "text": "Do the wings look like they're *bending?*"
+  },
+  {
+   "art": "wing",
+   "text": "*Good.* They're built to flex.",
+   "size": 100
+  },
+  {
+   "art": "wing",
+   "text": "In testing, a 787's wings bent up about *7.6 metres.*",
+   "v": 1,
+   "label": "7.6 m",
+   "say": "In testing, a seven eight seven's wings bent up about seven point six metres."
+  },
+  {
+   "art": "bigtext",
+   "text": "That's *one and a half times* the worst load expected.",
+   "label": "1.5×"
+  },
+  {
+   "art": "wing",
+   "text": "And they *passed.*",
+   "v": 2,
+   "size": 100
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts."
+  }
+ ]
+}

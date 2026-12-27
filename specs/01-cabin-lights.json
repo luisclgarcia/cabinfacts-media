@@ -1,0 +1,60 @@
+{
+ "brand": "CABIN FACTS",
+ "key": 0,
+ "bpm": 100,
+ "scenes": [
+  {
+   "art": "bulb",
+   "text": "The cabin lights *dim* before landing.",
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "sleeper",
+   "text": "It's *not* so you can sleep.",
+   "size": 104,
+   "hold": 0.9
+  },
+  {
+   "art": "eye",
+   "text": "Your eyes need *several minutes* to adjust to the dark."
+  },
+  {
+   "art": "watch",
+   "text": "In an emergency, crew aim to get everyone out in *90 seconds.*",
+   "hold": 1.1
+  },
+  {
+   "art": "watchfast",
+   "text": "There's *no time* to wait for your eyes.",
+   "size": 100,
+   "hold": 0.9
+  },
+  {
+   "art": "dimbulb",
+   "text": "So we dim the lights *early.*",
+   "size": 100,
+   "hold": 0.8
+  },
+  {
+   "art": "eyewide",
+   "text": "Your eyes are *ready* before you need them."
+  },
+  {
+   "art": "exit",
+   "text": "You'll spot the *floor lights* and *exit signs* instantly."
+  },
+  {
+   "art": "window",
+   "text": "Same reason the *window blinds* go up: we need to see *outside* before opening a door.",
+   "size": 80,
+   "hold": 1.2
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100,
+   "hold": 1.3
+  }
+ ]
+}

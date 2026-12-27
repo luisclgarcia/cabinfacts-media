@@ -1,0 +1,41 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "ear",
+   "text": "Why do your *ears pop* on a plane?",
+   "size": 100
+  },
+  {
+   "art": "mountain",
+   "text": "At cruise, the cabin is like being up to *8,000 feet* high.",
+   "label": "8,000 ft",
+   "say": "At cruise, the cabin is like being up to eight thousand feet high."
+  },
+  {
+   "art": "descent",
+   "text": "As the plane climbs and descends, that *pressure changes.*"
+  },
+  {
+   "art": "ear",
+   "text": "That puts *pressure* on your eardrums.",
+   "v": 1,
+   "size": 100
+  },
+  {
+   "art": "ear",
+   "text": "The pop is your ears *balancing* it out.",
+   "v": 2
+  },
+  {
+   "art": "ear",
+   "text": "*Swallow or yawn* to help it along.",
+   "v": 3,
+   "size": 100
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts."
+  }
+ ]
+}

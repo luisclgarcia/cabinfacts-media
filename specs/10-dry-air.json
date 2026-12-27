@@ -1,0 +1,41 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "bottle",
+   "text": "Why do you get so *thirsty* on a plane?",
+   "size": 100
+  },
+  {
+   "art": "drop",
+   "text": "The cabin air is *very dry.*",
+   "v": 1,
+   "size": 100
+  },
+  {
+   "art": "bigtext",
+   "text": "Humidity is often just *10–20%.*",
+   "label": "10–20%",
+   "size": 100,
+   "say": "Humidity is often just ten to twenty percent."
+  },
+  {
+   "art": "plane",
+   "text": "At cruising altitude, the outside air holds *almost no water.*"
+  },
+  {
+   "art": "drop",
+   "text": "And the cabin is constantly refreshed with that *dry air.*",
+   "v": 2
+  },
+  {
+   "art": "bottle",
+   "text": "So keep *drinking water* during your flight.",
+   "v": 1
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts."
+  }
+ ]
+}

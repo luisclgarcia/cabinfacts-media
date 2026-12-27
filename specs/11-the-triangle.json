@@ -1,0 +1,40 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "tri",
+   "text": "See a little *triangle* above some windows?"
+  },
+  {
+   "art": "tri",
+   "text": "It's not *decoration.*",
+   "v": 1,
+   "size": 100
+  },
+  {
+   "art": "wingview",
+   "text": "It marks the best *view of the wing.*",
+   "size": 100
+  },
+  {
+   "art": "wingview",
+   "text": "Crew use it to check the *flaps and slats.*",
+   "v": 1
+  },
+  {
+   "art": "wingview",
+   "text": "Or to make sure the wing is *de-iced.*",
+   "v": 2,
+   "size": 100
+  },
+  {
+   "art": "tri",
+   "text": "Bonus: it's the *best seat* for wing photos.",
+   "v": 1
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts."
+  }
+ ]
+}

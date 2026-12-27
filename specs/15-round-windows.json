@@ -1,0 +1,42 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "roundwin",
+   "text": "Why are plane windows *round?*",
+   "size": 100
+  },
+  {
+   "art": "sqwin",
+   "text": "The first jet airliner had *squarer* ones."
+  },
+  {
+   "art": "sqwin",
+   "v": 1,
+   "text": "But corners *concentrate stress.*",
+   "size": 100
+  },
+  {
+   "art": "sqwin",
+   "v": 2,
+   "text": "Flight after flight, *cracks* can grow there."
+  },
+  {
+   "art": "bigtext",
+   "label": "1954",
+   "say": "In nineteen fifty-four, two of those jets broke apart.",
+   "text": "In 1954, two of those jets *broke apart.*"
+  },
+  {
+   "art": "roundwin",
+   "v": 1,
+   "text": "Rounded edges *spread the load.*",
+   "size": 100
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "leftside",
+   "text": "You almost always board on the *left side.*"
+  },
+  {
+   "art": "ship",
+   "text": "It's a habit from *ships.*",
+   "size": 100
+  },
+  {
+   "art": "ship",
+   "text": "Ships docked on their left, the *port side.*",
+   "label": "PORT SIDE"
+  },
+  {
+   "art": "leftside",
+   "text": "That leaves the right side for *bags, fuel and catering.*",
+   "v": 1
+  },
+  {
+   "art": "leftside",
+   "text": "And the captain sits on the *left* to line up with the gate.",
+   "v": 2
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts."
+  }
+ ]
+}
