@@ -1,0 +1,45 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "navl",
+   "text": "Why is one wing light red and the other *green?*",
+   "size": 100
+  },
+  {
+   "art": "navl",
+   "text": "They show which way a plane is *facing.*",
+   "size": 100,
+   "v": 1
+  },
+  {
+   "art": "navl",
+   "text": "Red is always on the *left.* Green, on the *right.*",
+   "size": 100,
+   "v": 2
+  },
+  {
+   "art": "navl",
+   "text": "See both at night? It's *facing you.*",
+   "size": 100,
+   "v": 3
+  },
+  {
+   "art": "ship",
+   "text": "The idea came from *ships.*",
+   "size": 100,
+   "label": "SINCE THE 1800s"
+  },
+  {
+   "art": "navl",
+   "text": "Look for them on *your next night flight.*",
+   "size": 100,
+   "v": 4
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100
+  }
+ ]
+}

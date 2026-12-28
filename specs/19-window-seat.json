@@ -1,0 +1,45 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "nowin",
+   "text": "Why does your window seat have *no window?*",
+   "size": 100
+  },
+  {
+   "art": "nowin",
+   "text": "The windows and seats are planned *separately.*",
+   "size": 100,
+   "v": 1
+  },
+  {
+   "art": "nowin",
+   "text": "Windows are built into the plane. They *can't move.*",
+   "size": 100,
+   "v": 2
+  },
+  {
+   "art": "nowin",
+   "text": "But seats sit on *rails.*",
+   "size": 100,
+   "v": 3
+  },
+  {
+   "art": "nowin",
+   "text": "Each airline picks its *own spacing.*",
+   "size": 100,
+   "v": 4
+  },
+  {
+   "art": "nowin",
+   "text": "So some rows end up facing *a wall.*",
+   "size": 100,
+   "v": 5
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100
+  }
+ ]
+}

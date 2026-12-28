@@ -226,7 +226,7 @@ def seat(p,t,s):
 ILL={"bulb":bulb,"dimbulb":lambda p,t,s:bulb(p,t,s,0.1),"sleeper":sleeper,"eye":eye,"eyewide":lambda p,t,s:eye(p,t,s,True),"watch":watch,"watchfast":lambda p,t,s:watch(p,t,s,True),"exit":exitp,"window":window,"plane":plane,"ground":ground,"door":door,"weight":weight,"mask":mask,"descent":descent,"holewin":holewin,"panes":panes,"nosmoke":nosmoke,"ashtray":ashtray,"clipboard":clipboard,"bin":binx,"bubble":bubble,"slide":slide,"seat":seat}
 WHT=(255,255,255); PEACH=(244,214,190); WATER=(150,200,236)
 def bigtext(p,t,s):
-    u=ease(t/0.3); z=s.get("lsize",200); p.text((500,370),s["label"],int(z*(0.7+0.3*u)),s.get("lcol",RED))
+    u=ease(t/0.3); z=s.get("lsize",200); p.text((500,370),s["label"],int(z*(0.7+0.3*u)),tuple(s.get("lcol",RED)))
     w=ImageFont.truetype(FB,z).getlength(s["label"]); v=ease((t-0.25)/0.4)
     if v>0: p.line([(500-w/2,500),(500-w/2+w*v,500)],12,YEL,1.5)
 def food(p,t,s):
@@ -461,6 +461,92 @@ def oneeng(p,t,s):
             a=(t*9 if on else 0.4)+k*math.pi/2; p.line([(x,485),(x+44*math.cos(a),485+44*math.sin(a))],7,WHT if on else GREY)
     p.text((255,615),"ON",56,GREEN); p.text((745,615),"OFF",56,RED)
 ILL.update({"dog":dog,"barkplane":barkplane,"hydro":hydro,"oneeng":oneeng})
+def nowin(p,t,s):
+    v=s.get("v",0); xs=(70,410,750); sh=36*math.sin(t*3) if v==3 else 0
+    p.poly([(20,60),(980,60),(980,690),(20,690)],WHT,0); p.line([(20,60),(980,60)],6); p.line([(20,690),(980,690)],6)
+    for x in ((130,377,623,870) if v not in (0,5) else (130,870)):
+        p.poly(rr(x-62,110,x+62,300,58),SKY); p.poly(rr(x-80,92,x+80,318,72),None,4)
+        if v==2:
+            for dx in (-80,80): p.ell(x+dx,205,11,11,RED,0)
+    if v==3: p.poly(rr(30,664,970,690,8),YEL,5)
+    o=0
+    if v==4: o=-1
+    for k,x in enumerate((65,380,695) if v not in (0,5) else (365,)):
+        x+=sh+(o*(k-1)*40*ease((t-0.3)/0.6) if o else 0); q=0.86
+        p.line([(x+40,600),(x+25,664)],8); p.line([(x+200,600),(x+215,664)],8)
+        p.poly(rr(x,300,x+62,590,26),BLUE); p.poly(rr(x,565,x+235,618,22),BLUE)
+    if v==0: p.text((500,205),"?",int(190*(0.94+0.06*math.sin(t*5))),RED)
+    if v==3: arrow(p,430,500,300,500); arrow(p,570,500,700,500)
+    if v==4:
+        for a in (255,530): arrow(p,a+95,470,a+15,470); arrow(p,a+95,470,a+175,470)
+    if v==5: cross(p,420,130,580,270,ease((t-0.4)/0.5))
+def wtip(p,t,s):
+    v=s.get("v",0); g=ease((t-0.2)/0.6) if v==4 else 1
+    if v in (2,3): tip=[(700,430),(880,400),(880,425),(700,470)]
+    p.poly([(60,470),(700,420),(790,395),(860,190),(905,190),(860,430),(720,478),(60,560)] if v not in (2,3) else [(60,470),(780,412),(800,440),(60,560)],LT)
+    if v not in (2,3): p.poly([(790,395),(860,190),(905,190),(860,430)],RED)
+    if v==0:
+        a=8*math.sin(t*5); arrow(p,700,300+a,790,220+a,YEL,12)
+    if v==1:
+        p.poly(rr(330,130,520,360,18),GREEN); p.poly(rr(355,155,495,225,10),WHT,5); p.line([(520,200),(570,200),(570,320),(545,340)],10)
+        arrow(p,240,150,240,330,GREEN,14); p.text((425,295),"FUEL",48,WHT)
+    if v==2:
+        for x in (260,430,600):
+            o=12*math.sin(t*6+x); arrow(p,x,680+o,x+60,590+o,RED,9)
+        pts=[(720+150*math.cos(a),425-150*math.sin(a)) for a in np.linspace(-1.1,1.9,16)]; k=max(2,int(16*ease((t-0.3)/0.9))); p.line(pts[:k],12,RED)
+        if k==16: arrow(p,pts[-2][0],pts[-2][1],pts[-1][0]-10,pts[-1][1]+6,RED,12)
+    if v in (3,4):
+        z=1 if v==3 else 1-0.6*g; cx,cy=(835,330) if v==3 else (885,120)
+        n=46; pts=[(cx+(14+a*9.5)*z*math.cos(a-t*7),cy+(14+a*9.5)*z*math.sin(a-t*7)) for a in np.linspace(0,14.5,n)]; p.line(pts,10 if v==3 else 7,RED if v==3 else GREY)
+        if v==4: check(p,480,200,120,ease((t-0.7)/0.3))
+def navl(p,t,s):
+    v=s.get("v",0); L=s.get("v",0)
+    p.poly(rr(30,40,970,720,50),(48,56,84))
+    for k,(x,y) in enumerate(((110,120),(240,210),(400,110),(620,130),(790,100),(900,220),(90,610),(300,650),(690,640),(890,600))): p.ell(x,y,5+1.5*math.sin(t*4+k),5+1.5*math.sin(t*4+k),WHT,0)
+    G=(70,190,130); RD=(226,74,58); pu=1+0.12*math.sin(t*7)
+    def glow(x,y,c):
+        for a in np.linspace(0,6.28,8,endpoint=False): p.line([(x+44*pu*math.cos(a),y+44*pu*math.sin(a)),(x+68*pu*math.cos(a),y+68*pu*math.sin(a))],7,c)
+        p.ell(x,y,28,28,c,5)
+    if v in (1,2):
+        # seen from above, nose up: left wing = picture left
+        p.poly([(455,330),(455,450),(150,540),(150,500)],LT); p.poly([(545,330),(545,450),(850,540),(850,500)],LT)
+        p.poly([(470,600),(470,650),(370,690),(370,662)],LT,5); p.poly([(530,600),(530,650),(630,690),(630,662)],LT,5)
+        p.poly([(500,130),(535,175),(545,240),(540,600),(515,690),(485,690),(460,600),(455,240),(465,175)],WHT); p.poly([(472,205),(528,205),(520,180),(480,180)],BLUE,4)
+        glow(150,515,RD); glow(850,515,G)
+        if v==1: arrow(p,700,330+12*math.sin(t*5),700,160+12*math.sin(t*5),YEL,14)
+        else: p.text((190,400),"LEFT",60,WHT); p.text((800,400),"RIGHT",60,WHT)
+    else:
+        # nose-on view: the plane's left wing is on the picture's right
+        p.poly([(400,410),(400,445),(130,375),(130,358)],LT); p.poly([(600,410),(600,445),(870,375),(870,358)],LT); p.poly([(480,270),(520,270),(511,130),(489,130)],RED)
+        for x in (290,710): p.ell(x,465,50,50,LT); p.ell(x,465,33,33,DK,4)
+        p.ell(500,400,120,130,WHT); p.poly([(425,365),(575,365),(558,322),(442,322)],DK)
+        glow(130,362,G); glow(870,362,RD)
+        if v==0: p.text((500,625),"?",120,YEL)
+        if v==4: check(p,450,590,90,ease((t-0.4)/0.3))
+def vent(p,t,s):
+    v=s.get("v",0); k0=1 if v!=4 else 1-ease((t-0.4)/1.3)
+    p.poly([(60,70),(940,70),(900,230),(100,230)],LT); p.line([(130,232),(870,232)],16,DK)
+    for x in (300,500,700): p.ell(x,150,42,34,WHT,5); p.ell(x,150,16,13,DK,0)
+    if k0>0.04:
+        for k in range(18):
+            f=(t*0.35+k/18)%1; x=170+((k*7)%18)*39; r=(26+52*f)*k0*(0.7 if v in (2,3) else 1); p.ell(x+16*math.sin(t*2+k),262+(300 if v in (0,1) else 170)*f,r*1.35,r,WHT,3,GREY)
+    if v==1:
+        u=ease((t-0.3)/0.4)
+        if u>0.1:
+            for x,y,r in ((400,630,62),(500,590,88),(605,630,66)): p.ell(x,y,r*u,r*0.85*u,SKY,6)
+            p.poly(rr(345,625,665,695,34),SKY,0); p.line([(372,696),(640,696)],6)
+    if v==2:
+        p.ell(500,600,78,78,YEL)
+        for a in np.linspace(0,6.28,10,endpoint=False): a+=t*0.6; p.line([(500+100*math.cos(a),600+100*math.sin(a)),(500+132*math.cos(a),600+132*math.sin(a))],9,YEL)
+        for x in (230,770): 
+            q=lambda c,r:[(c,600-2*r)]+[(c+r*math.cos(math.radians(a)),600+r*math.sin(math.radians(a))) for a in np.linspace(-60,240,20)]
+            p.poly(q(x,44),WATER)
+    if v==3:
+        o=12*math.sin(t*6)
+        for x in (320,680): arrow(p,x,300+o,x,430+o,BLUE,14); arrow(p,x,690-o,x,560-o,RED,14)
+        p.text((500,365),"COLD",62,BLUE); p.text((500,630),"WARM",62,RED)
+    if v==4: check(p,440,440,130,ease((t-1.2)/0.3))
+ILL.update({"nowin":nowin,"wtip":wtip,"navl":navl,"vent":vent})
 def layout(words,size):
     f=ImageFont.truetype(FB,size); sp=f.getlength(" "); lines=[[]]; w=0
     for i,(t,h) in enumerate(words):

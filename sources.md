@@ -14,3 +14,8 @@
 
 # Week 4 sources
 - 18 Barking plane (A320 family power transfer unit cycling on and off, mostly while taxiing on one engine; it transfers pressure, not fluid): https://thepointsguy.com/news/why-airbus-planes-sometimes-bark ; https://askthepilot.com/?p=3047 ; https://aerospaceglobalnews.com/news/airbus-ptu-barking-dog-noise/
+
+- 19 Window seat, no window (airlines choose seat spacing, windows fixed in the structure): https://aerospaceglobalnews.com/news/why-aircraft-windows-dont-line-up-with-seats/ ; https://www.jalopnik.com/1997592/reason-windows-dont-line-up-with-seats-boeing-planes
+- 20 Wing tips (weaker tip vortex, 4 to 6% fuel saving; NASA 707 tests 6.5%): https://spinoff.nasa.gov/node/10666 ; https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets
+- 21 Red and green lights (red left, green right; from ships, 1840s): https://www.law.cornell.edu/cfr/text/14/25.1385 ; https://www.slashgear.com/1805949/airplanes-red-green-lights-explained-why-have-what-for ; https://generalaviationnews.com/2019/07/20/questions-from-the-cockpit-light-up-the-night
+- 22 Cabin fog (condensation on hot, humid days, short-lived; FAA quoted): https://www.ksl.com/article/51032406/fog-in-the-airplane-heres-why-you-shouldnt-worry ; https://afar.com/magazine/what-causes-fog-in-airplane-aisles

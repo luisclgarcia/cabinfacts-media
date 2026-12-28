@@ -1,0 +1,51 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "wtip",
+   "text": "Why do wing tips *bend up?*",
+   "size": 100
+  },
+  {
+   "art": "wtip",
+   "text": "They help the plane *burn less fuel.*",
+   "size": 100,
+   "v": 1
+  },
+  {
+   "art": "wtip",
+   "text": "Air under the wing *spills over* the tip.",
+   "size": 100,
+   "v": 2
+  },
+  {
+   "art": "wtip",
+   "text": "It spins into a *mini tornado* that drags on the plane.",
+   "size": 92,
+   "v": 3
+  },
+  {
+   "art": "wtip",
+   "text": "The bent tip makes that swirl *weaker.*",
+   "size": 100,
+   "v": 4
+  },
+  {
+   "art": "bigtext",
+   "text": "Fuel saved? Often around *4 to 6%.*",
+   "size": 100,
+   "label": "4–6%",
+   "lcol": [
+    56,
+    128,
+    96
+   ],
+   "say": "Fuel saved? Often around four to six percent."
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100
+  }
+ ]
+}

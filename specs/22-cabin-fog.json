@@ -1,0 +1,44 @@
+{
+ "brand": "CABIN FACTS",
+ "scenes": [
+  {
+   "art": "vent",
+   "text": "See *fog* coming from the cabin vents?",
+   "size": 100
+  },
+  {
+   "art": "vent",
+   "text": "It's usually not smoke. It's a *tiny cloud.*",
+   "size": 100,
+   "v": 1
+  },
+  {
+   "art": "vent",
+   "text": "It shows up on *hot, humid* days.",
+   "size": 100,
+   "v": 2
+  },
+  {
+   "art": "vent",
+   "text": "Cold air from the vents meets *warm, damp* air.",
+   "size": 100,
+   "v": 3
+  },
+  {
+   "art": "drop",
+   "text": "The moisture turns into *tiny droplets.*",
+   "size": 100
+  },
+  {
+   "art": "vent",
+   "text": "As the air warms up, the fog *disappears.*",
+   "size": 100,
+   "v": 4
+  },
+  {
+   "art": "plane",
+   "text": "Now you know. *Follow* for more cabin facts.",
+   "size": 100
+  }
+ ]
+}
