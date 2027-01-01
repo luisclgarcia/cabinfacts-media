@@ -1,5 +1,5 @@
 # CabinFacts weekly run
-Faceless short videos explaining the "why" behind things on a plane. Channels in Buffer: YouTube, TikTok, Instagram. Owner timezone: Europe/Lisbon. This repository is PUBLIC: never commit personal data, account IDs, tokens or links with tokens.
+Faceless short videos explaining the "why" behind things on a plane. Channels in Buffer: YouTube, TikTok, Instagram. Owner timezone: Europe/Lisbon. Use ONLY the three channels named CabinFacts / cabinfacts. Other channels may appear in the same Buffer account: they belong to a different project, so never post to them, count them or read their numbers, and always pass the three CabinFacts channelIds as a filter to list_posts. This repository is PUBLIC: never commit personal data, account IDs, tokens or links with tokens.
 
 Goal of each run: one video a day. Fill the coming Monday to Sunday, 18:00 Lisbon time, on all three channels: normally 7 new videos (21 posts). The Buffer free plan allows 10 scheduled posts per channel, so never queue further ahead than that.
 
